@@ -1,0 +1,14 @@
+--Dos clientes que comecaram SQL no primeiro dia, quantos chegaram ate o 5 dia?
+
+
+SELECT count(DISTINCT idCliente)
+
+FROM transacoes AS t1
+
+WHERE t1.idCliente IN(
+    SELECT DISTINCT idCliente
+    FROM transacoes
+    WHERE substr(DtCriacao, 1, 10) = '2025-08-25'
+)
+
+AND substr(DtCriacao, 1, 10) = '2025-08-29'
