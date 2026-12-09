@@ -1,5 +1,7 @@
 --Quem iniciou o curso no primeiro dia, em media assistiu quantas aulas?
 
+--AULA
+
 WITH 
 --Quem participou da primeira aula
 tb_primeiro_dia AS (
